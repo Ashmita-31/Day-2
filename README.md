@@ -42,3 +42,11 @@ Arrays are one of the fundamental concepts in Data Structures and Algorithms (DS
 | Find Second Largest | O(n) |
 | Find Second Smallest | O(n) |
 
+## How to practice
+
+1.Open each file
+2.Read the comments carefully
+3.Run the file
+4.Change the values and see what happens
+5.Try the small exercises
+6.Copy the AI Prompt at the bottom and paste it to any AI for deeper understanding
